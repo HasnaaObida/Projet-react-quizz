@@ -1,0 +1,105 @@
+body {
+  font-family: Arial, sans-serif;
+  background-image: url('../public/background/technologie.jpg');
+  background-size: cover;
+  background-position: center;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+nav {
+  background: #060991;
+  color: #ffffff;
+  font-weight:lighter;
+  text-transform: uppercase;
+  display: flex;  
+  padding: 20px;
+  justify-content: center;
+}
+
+a{
+  color: #ffffff;
+  justify-items: center;
+  text-align: center;
+  list-style: none;
+  display: inline-block;
+  text-decoration: none;
+  gap: 60px;
+  transition: all 0.1s ease 0.2s;
+  font-weight:lighter;
+  text-transform: uppercase;
+  padding: 0 30px;
+  font-weight:bolder;
+
+}
+.Dhome{
+  height: 449px;
+}
+
+h1{
+  font-family: Inter;
+  font-size: 60px;
+  color: #FEFEFE;
+}
+.pHome{
+  font-size: 30px;
+  font-family: Goldman;
+  color: #070246;
+  text-align: center;
+  margin: 90px;
+}
+
+button {
+  background-color: #060991;
+  border: none;
+  margin: 10px;
+  width: 200px;
+  height: 60px;
+  border-radius: 30px;
+  margin-bottom: 50px;
+  color: #FEFEFE;
+  font-size: 14px;
+  text-align: center;
+  
+}
+
+button:hover {
+  background-color: #423F96;
+}
+
+footer{
+  background: #060991; 
+  padding: 5px ;
+  color: #fff;
+  text-align: center;
+  padding: "1rem"; 
+  margin-Top: "2rem";
+  
+}
+.footer-container p{
+  text-align: center;
+  color: #fff;
+}
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  font-size: 14px;
+  margin-top:50px;
+  background: #060991; 
+}
+.quiz, .result{
+    height: 399px;
+    margin: 70px;
+}
+h2{
+  font-family: Inter;
+  font-size: 35px;
+  color: #FEFEFE;
+}
+h3{
+  font-family: Inter;
+  font-size: 25px;
+  color: #dfdddd;
+}
